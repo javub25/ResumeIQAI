@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --font-family-display: "Michroma-Font", sans-serif;
+  --color-background: #0b1220;
+  --color-text: white;
+  --color-foreground: var(--foreground);
+
+  --color-glow-primary: rgba(14, 165, 233, 0.2);   
+  --color-glow-secondary: rgba(59, 130, 246, 0.12);
+  --color-grid-mesh: rgba(167, 187, 220, 0.08);    
+  
+
+  --bg-gradient-ambient-primary: radial-gradient(
+    circle at 12% -8%, 
+    var(--color-glow-primary), 
+    transparent 38%
+  );
+  --bg-gradient-ambient-secondary: radial-gradient(
+    circle at 88% 0%, 
+    var(--color-glow-secondary), 
+    transparent 42%
+  );
+  --bg-gradient-pattern-grid: radial-gradient(
+    var(--color-grid-mesh) 1px, 
+    transparent 1px
+  );
+
+  --bg-card-color-base: rgba(15, 23, 42, 0.65);
+  --border-card-color-base: rgba(148, 163, 184, 0.26);
+
+  --border-card-width: 1px;
+  --border-card-solid: solid;
+
+  --border-card: var(--border-card-width) var(--border-card-solid) var(--border-card-color-base);
+
+  --animation-card-duration-fast: 300ms;
+}
+
+@font-face {
+    font-family: "Michroma-Font";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("assets/fonts/Michroma-Regular.woff2") 
+    format("woff2");
+}
+
+
+body {
+    font-family: var(--font-family-display);
+    background: var(--color-background);
+    color: var(--color-text);
+
+    background-image: 
+      var(--bg-gradient-ambient-primary), 
+      var(--bg-gradient-ambient-secondary), 
+      var(--bg-gradient-pattern-grid);
+
+    background-size: auto, auto, 24px 24px;
+    background-attachment: fixed;
+}
+
+main {
+    @apply grid min-h-dvh grid-rows-[auto_1fr_auto];
+}

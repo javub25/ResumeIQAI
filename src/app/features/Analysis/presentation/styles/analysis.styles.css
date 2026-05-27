@@ -1,0 +1,28 @@
+@reference "../../../../globals.css";
+
+
+.AnalyzeButton 
+{
+  @apply block w-full max-w-[17rem] mx-auto mt-4 py-3.5 text-center;
+
+  @apply text-[12px] font-medium tracking-[0.3px] rounded-[10px];
+  
+  transition: all var(--animation-card-duration-fast);
+  border: var(--border-card);
+}
+
+.AnalyzeButtonActive 
+{
+  @apply text-black bg-cyan-300 border-cyan-400 cursor-pointer;
+
+  @apply hover:bg-slate-950 hover:text-cyan-300 hover:border-cyan-300;
+  @apply hover:-translate-y-0.5 hover:shadow-[0_0_15px_rgba(34,211,238,0.4)];
+
+  transition: all var(--animation-card-duration-fast);
+}
+
+.AnalyzeButtonInactive 
+{
+  @apply text-white cursor-not-allowed;
+  background: var(--bg-card-color-base);
+}

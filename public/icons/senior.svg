@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Mountain fill -->
+  <polygon points="24,8 44,40 4,40" fill="white" fill-opacity="0.20"/>
+  <!-- Mountain outline -->
+  <polyline points="4,40 24,8 44,40" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Snow-cap line -->
+  <polyline points="17,23 24,9 31,23" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.45"/>
+  <!-- 5-point star at summit -->
+  <polygon points="24,1 25.4,5.1 29.8,5.1 26.4,7.7 27.6,11.8 24,9.2 20.4,11.8 21.6,7.7 18.2,5.1 22.6,5.1" fill="white"/>
+  <!-- Ground line -->
+  <line x1="2" y1="40" x2="46" y2="40" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.35"/>
+</svg>
