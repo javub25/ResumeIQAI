@@ -11,7 +11,8 @@ export async function requestAnalysis(request: ResumeFileExperience)
   const data = await response.json();
 
   if (data.error) {
-    throw new Error(data.error);
+    const message = data.details ? `${data.error} — ${data.details}` : data.error;
+    throw new Error(message);
   }
 
   return data;

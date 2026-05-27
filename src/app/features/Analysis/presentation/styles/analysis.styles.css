@@ -3,7 +3,7 @@
 
 .AnalyzeButton 
 {
-  @apply block w-full max-w-[17rem] mx-auto mt-4 py-3.5 text-center;
+  @apply block w-full max-w-[17rem] mx-auto mt-4 py-3.5 text-center mb-5;
 
   @apply text-[12px] font-medium tracking-[0.3px] rounded-[10px];
   

@@ -19,8 +19,12 @@ export class AnalyzeAdapter
         );
 
         const anthropicText = getAnthropicTextFromResponse(responseMessage);
-    
-        return JSON.parse(anthropicText);
+
+        try {
+            return JSON.parse(anthropicText);
+        } catch {
+            throw new Error(`Anthropic returned non-JSON response: ${anthropicText.slice(0, 200)}`);
+        }
     };
 
     private createMessagePrompt = (resumeText: string, experienceLevel: ExperienceLevel) =>

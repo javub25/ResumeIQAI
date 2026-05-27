@@ -10,15 +10,17 @@ export class AnalysisReceptionist
     {
         try
         {
-            const { resumeText, profile } = await this.getRequestBody(request);
+            const { resumeText, experience } = await this.getRequestBody(request);
 
-            const analysisData = await this.analyzeUseCase.analyze(resumeText, profile);
+            const analysisData = await this.analyzeUseCase.analyze(resumeText, experience);
 
             return this.sendResponseStatus(200, analysisData);
         }
 
         catch (resumeError)
         {
+            console.error("[AnalysisReceptionist] handleAnalyzeResume error:", resumeError);
+
             return this.sendResponseStatus
             (
                 500,

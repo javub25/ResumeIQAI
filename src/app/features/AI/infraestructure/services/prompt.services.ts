@@ -36,7 +36,6 @@ export class PromptServices
     public static resume(resumeText: string): string 
     {
         const MAX_CHARS = 3500;
-        return `RESUME:\n${resumeText.slice(0, MAX_CHARS)}
-    }`;
+        return `RESUME:\n${resumeText.slice(0, MAX_CHARS)}`;
   }
 }

@@ -30,7 +30,7 @@ export class AnalyzeUseCases
             return historicalReview;
         }
 
-        return this.getNewAnalysis(resumeText, experienceLevel, analysisIdentifier);
+        return this.getNewAnalysis(resumeText, validatedAnalysisLevel, analysisIdentifier);
     };
 
     private ensureValidAnalysisLevel(level: ExperienceLevel): ExperienceLevel
